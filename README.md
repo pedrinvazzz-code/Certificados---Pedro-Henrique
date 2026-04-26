@@ -7,6 +7,24 @@ Este espaço foi criado para centralizar e documentar minha jornada de aprendiza
 
 ![Image](https://github.com/user-attachments/assets/f79b2b07-1c22-4124-b11e-a5b921672b0a)
 
+
+## Linkedin Learning 
+
+ - Python for Data Engineering: From Beginner to Advanced Complete Guide
+
+ <img width="927" height="711" alt="Image" src="https://github.com/user-attachments/assets/ed70e048-0250-4051-8cc3-fd8c6ce2f14e" />
+
+
+- Hands-On Advanced Python: Data Engineering Basics
+
+ <img width="1015" height="780" alt="Image" src="https://github.com/user-attachments/assets/b0a91d84-4dfc-4063-9468-7e35b8b30c69" />
+
+
+- Introduction to Career Skills in Data Analytics
+  
+ <img width="1310" height="971" alt="Image" src="https://github.com/user-attachments/assets/b602ee92-d62a-44df-ad29-39b3048cb5c7" />
+
+
 ## Data Camp
 - Introduction to SQL
  ![Image](https://github.com/user-attachments/assets/eaaef20a-9eaa-4180-91e2-f9e0f7211691)
@@ -18,6 +36,7 @@ Este espaço foi criado para centralizar e documentar minha jornada de aprendiza
 - Joining Data in SQL
 
   ![Image](https://github.com/user-attachments/assets/07af2cef-fb34-4f9f-9a4a-07cf8d828b7f)
+
 
 ## Fluency Academy
 
@@ -36,5 +55,5 @@ Este espaço foi criado para centralizar e documentar minha jornada de aprendiza
 - Business English
 
   ![Image](https://github.com/user-attachments/assets/6f40ea19-dfe9-4a26-aa72-05a77abbd509)
-
+  
   
