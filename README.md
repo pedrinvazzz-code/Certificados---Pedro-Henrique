@@ -1,6 +1,14 @@
 ﻿# Certificados - Pedro-Henrique
 Este espaço foi criado para centralizar e documentar minha jornada de aprendizado.
 
+
+## Google
+
+- Introduction to Git and GitHub
+
+  [![Image](Certificados/Google/introduction_to_git_and_github.png)](Certificados/Google/introduction_to_git_and_github.pdf)
+  
+
 ## IBM
 
 - Python for Data Science
@@ -74,8 +82,3 @@ Este espaço foi criado para centralizar e documentar minha jornada de aprendiza
 
   ![Image](https://github.com/user-attachments/assets/6f40ea19-dfe9-4a26-aa72-05a77abbd509)
 
-## Google
-
-- Introduction to Git and GitHub
-
-  [![Image](Certificados/Google/introduction_to_git_and_github.png)](Certificados/Google/introduction_to_git_and_github.pdf)
