@@ -57,3 +57,20 @@ Este espaço foi criado para centralizar e documentar minha jornada de aprendiza
   ![Image](https://github.com/user-attachments/assets/6f40ea19-dfe9-4a26-aa72-05a77abbd509)
   
   
+## IBM
+
+- Python for Data Science
+
+  [![Image](Certificados/IBM/pyhton_for_data_science.png)](Certificados/IBM/Python_for_Data_Science.pdf)
+
+- Databases and SQL with Python
+
+  [![Image](Certificados/IBM/databases_and_sql_with_python.png)](Certificados/IBM/Databases_and_SQL_with_Python.pdf)
+
+- Python Project for Data Engineering
+
+  [![Image](Certificados/IBM/pyhton_project_for_data_engineering.png)](Certificados/IBM/Python_project_for_data_engineering.pdf)
+
+- Introduction to Data Engineering
+
+  [![Image](Certificados/IBM/introduction_data_engineering.png)](Certificados/IBM/Introduction_Data_Engineering.pdf)
